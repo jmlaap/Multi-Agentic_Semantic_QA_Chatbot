@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+
+# OS files
+.DS_Store
+
+# Qdrant data (vector database files)
+qdrant_data/
+qdrant_data_cli/
+
+# DeepEval cache
+.deepeval/ 

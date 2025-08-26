@@ -1,0 +1,92 @@
+[
+  {
+    "query": "What is the primary sense sharks use to detect prey?",
+    "expected": "Sharks primarily use electroreception through their ampullae of Lorenzini to detect prey.",
+    "prediction": "The primary sense sharks use to detect prey is their ability to detect electric fields produced by prey hidden in sand.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0,
+    "contextual_precision": 0.3333333333333333,
+    "contextual_recall": 0.0
+  },
+  {
+    "query": "How do sharks demonstrate observational learning?",
+    "expected": "Juvenile lemon sharks can use observational learning in their investigation of novel objects in their environment.",
+    "prediction": "Sharks demonstrate observational learning by investigating novel objects in their environment, showing curiosity and behavior resembling play, and potentially mistaking humans for species that are their normal prey, such as seals. This suggests that they are capable of learning and adapting based on their observations.",
+    "faithfulness": 1.0,
+    "relevancy": 0.8,
+    "contextual_precision": 1.0,
+    "contextual_recall": 1.0
+  },
+  {
+    "query": "What is the function of the ampullae of Lorenzini in sharks?",
+    "expected": "The ampullae of Lorenzini allow sharks to sense electric fields in the water, helping them locate prey.",
+    "prediction": "The ampullae of Lorenzini are electroreceptor organs in sharks that help them detect the electromagnetic fields produced by all living things. This aids sharks, particularly hammerhead sharks, in finding prey.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0,
+    "contextual_precision": 1.0,
+    "contextual_recall": 1.0
+  },
+  {
+    "query": "Why are sharks important to marine ecosystems?",
+    "expected": "Sharks are apex predators that help maintain the balance of marine ecosystems by controlling the population of other species.",
+    "prediction": "Sharks are important to marine ecosystems because they are top order predators that play a crucial role in maintaining the balance of the ecosystem. They regulate the populations of other marine species, which in turn helps to ensure the health of the overall ecosystem. Additionally, sharks help to maintain the diversity of species in the ocean and contribute to the overall stability and resilience of the marine environment.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0,
+    "contextual_precision": 1.0,
+    "contextual_recall": 1.0
+  },
+  {
+    "query": "What are the main threats to shark populations?",
+    "expected": "The main threats to sharks include overfishing, shark finning, habitat alteration, pollution, and coastal development.",
+    "prediction": "The main threats to shark populations are habitat alteration, damage and loss from coastal development, pollution, impact of fisheries on the seabed and prey species, overfishing, and the practice of shark finning. These activities have led to a significant reduction in shark populations, with a 71% decrease since 1970.",
+    "faithfulness": 1.0,
+    "relevancy": 0.6666666666666666,
+    "contextual_precision": 1.0,
+    "contextual_recall": 1.0
+  },
+  {
+    "query": "How do sharks breathe while sleeping?",
+    "expected": "Sharks that can breathe while not swimming use their spiracles to force water over their gills. Species that need to swim continuously go through sleep swimming, where the shark is essentially unconscious but continues swimming.",
+    "prediction": "Sharks breathe while sleeping through a process known as \"sleep swimming.\" During sleep swimming, the shark is essentially unconscious but still able to swim forward to allow water to flow over its gills, providing a constant supply of oxygenated water necessary for breathing.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0,
+    "contextual_precision": 1.0,
+    "contextual_recall": 1.0
+  },
+  {
+    "query": "What is the difference between filter-feeding and carnivorous sharks?",
+    "expected": "Filter-feeding sharks like whale sharks and basking sharks feed on plankton using specialized gill rakers, while carnivorous sharks hunt and eat other animals. Filter feeders have small teeth since they don't need them for feeding.",
+    "prediction": "Filter-feeding sharks, such as basking sharks, whale sharks, and megamouth sharks, have evolved unique strategies to feed on plankton by using gill rakers to trap and swallow their prey. On the other hand, carnivorous sharks, like cookiecutter sharks, feed on flesh sliced out of other larger fish and marine mammals using sharp teeth. The main difference is that filter-feeding sharks primarily consume plankton, while carnivorous sharks prey on other animals for their diet.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0,
+    "contextual_precision": 1.0,
+    "contextual_recall": 1.0
+  },
+  {
+    "query": "How do sharks' teeth work?",
+    "expected": "Shark teeth are embedded in the gums and are constantly replaced throughout life. Multiple rows of replacement teeth grow in a groove and move forward like a conveyor belt. Tooth shape depends on diet - crushing teeth for mollusks, needle-like for fish, and serrated for larger prey.",
+    "prediction": "Sharks' teeth are constantly replaced throughout their lives and are embedded in the gums rather than directly attached to the jaw. The shape of a shark's teeth depends on its diet - for example, sharks that feed on mollusks and crustaceans have dense and flattened teeth for crushing, while those that feed on fish have needle-like teeth for gripping. Sharks that prey on larger animals like mammals have pointed lower teeth for gripping and triangular upper teeth for cutting. The serrated edges of some shark teeth, like those of tiger sharks, are used for sawing through flesh.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0,
+    "contextual_precision": 1.0,
+    "contextual_recall": 0.6666666666666666
+  },
+  {
+    "query": "What conservation measures exist for sharks?",
+    "expected": "Conservation measures include shark sanctuaries, fishing bans, CITES protection for endangered species, shark finning prohibitions, and protected species designations in various countries.",
+    "prediction": "Some conservation measures that exist for sharks include campaigning to limit shark fishing, establishing shark sanctuaries, raising awareness about threats to sharks such as habitat alteration, pollution, and overfishing, and advocating for sustainable fishing practices. Organizations like the Shark Trust also work towards protecting and preserving shark populations. The documentary Sharkwater has also raised awareness about the importance of conserving sharks and the need to prevent them from being hunted to extinction.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0,
+    "contextual_precision": 1.0,
+    "contextual_recall": 0.0
+  },
+  {
+    "query": "How do sharks maintain buoyancy?",
+    "expected": "Sharks rely on a large liver filled with oil containing squalene and their cartilage, which is about half the normal density of bone. They also use dynamic lift while swimming to maintain depth.",
+    "prediction": "Sharks maintain buoyancy through various methods. Unlike bony fish, they do not have gas-filled swim bladders. Instead, they rely on dynamic lift while swimming. Some sharks, like sand tiger sharks, store air in their stomachs to act as a form of swim bladder. Bottom-dwelling sharks, such as nurse sharks, have negative buoyancy, which allows them to rest on the ocean floor.",
+    "faithfulness": 1.0,
+    "relevancy": 1.0,
+    "contextual_precision": 1.0,
+    "contextual_recall": 0.5
+  }
+]
